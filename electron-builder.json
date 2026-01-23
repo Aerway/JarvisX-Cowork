@@ -1,0 +1,63 @@
+{
+    "appId": "com.devagentforge.jarvisxcowork",
+    "productName": "JarvisX-Cowork",
+    "files": [
+        "dist-electron",
+        "dist-react",
+        "scripts"
+    ],
+    "extraResources": [
+        "dist-electron/preload.cjs"
+    ],
+    "asarUnpack": [
+        "node_modules/@anthropic-ai/claude-agent-sdk/**/*",
+        "scripts/**/*"
+    ],
+    "icon": "./assets/logo/jarvisx-color.png",
+    "mac": {
+        "target": "dmg",
+        "extendInfo": {
+            "CFBundleName": "JarvisX-Cowork",
+            "CFBundleDisplayName": "JarvisX-Cowork"
+        }
+    },
+    "linux": {
+        "target": "AppImage",
+        "category": "Utility"
+    },
+    "win": {
+        "target": [
+            {
+                "target": "portable",
+                "arch": ["x64"]
+            },
+            {
+                "target": "nsis",
+                "arch": ["x64"]
+            }
+        ],
+        "icon": "./assets/logo/jarvisx-color.png",
+        "artifactName": "JarvisX-Cowork-${version}-${arch}.${ext}",
+        "requestedExecutionLevel": "asInvoker",
+        "extraResources": [
+            {
+                "from": "scripts/JarvisArt",
+                "to": "scripts/JarvisArt",
+                "filter": ["**/*"]
+            }
+        ]
+    },
+    "nsis": {
+        "oneClick": false,
+        "allowToChangeInstallationDirectory": true,
+        "createDesktopShortcut": true,
+        "createStartMenuShortcut": true,
+        "shortcutName": "JarvisX-Cowork",
+        "perMachine": false,
+        "installerIcon": "./assets/logo/jarvisx-color.png",
+        "uninstallerIcon": "./assets/logo/jarvisx-color.png"
+    },
+    "portable": {
+        "artifactName": "JarvisX-Cowork-${version}-${arch}-portable.${ext}"
+    }
+}

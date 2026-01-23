@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+dist-react/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+loglevel.log
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Electron build output
+out/
+release/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Python virtual environments (for JarvisArt scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# JarvisArt temporary outputs
+/tmp/
+*.pyc
+
+# ==================== 敏感配置文件 (IMPORTANT!) ====================
+# 包含 API Keys 的配置文件 - 绝不能提交!
+configs/skills.config.json
+configs/jarvisx-config.json
+configs/*.local.json
+
+# ==================== 用户生成的输出文件 ====================
+# 这些目录包含用户生成的测试文件
+scripts/Sora2/output/
+scripts/Nanobanana/output/
+scripts/Nanobanana-Edit/output/
+scripts/JarvisArt/clients/output/
+
+# ==================== TypeScript 构建信息 ====================
+tsconfig.tsbuildinfo
+
+# ==================== LLaMA-Factory 临时文件 ====================
+scripts/JarvisArt/servers/llamafactory/*.egg-info/
+scripts/JarvisArt/servers/llamafactory/build/
+scripts/JarvisArt/servers/llamafactory/dist/
+scripts/JarvisArt/servers/llamafactory/.cache/

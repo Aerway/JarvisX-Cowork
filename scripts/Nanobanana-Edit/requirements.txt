@@ -1,0 +1,5 @@
+# Nanobanana-Edit Image-to-Image Dependencies
+# Python 3.8+ required
+
+requests>=2.28.0
+Pillow>=9.0.0

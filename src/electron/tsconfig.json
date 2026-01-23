@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "target": "ESNext",
+        "module": "NodeNext",
+        "outDir": "../../dist-electron",
+        "skipLibCheck": true,
+        "composite": true,
+        "declaration": true,
+        // add global types
+        "types": [
+            "../../types"
+        ]
+    },
+    "include": ["./**/*"]
+}

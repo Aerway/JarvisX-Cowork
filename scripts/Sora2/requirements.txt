@@ -1,0 +1,2 @@
+# Sora2 Video Generation Dependencies
+requests>=2.28.0

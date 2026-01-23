@@ -1,0 +1,213 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Skills Configuration",
+  "description": "Configuration for Coworker-JarvisX skills (Nanobanana, Nanobanana-Edit, JarvisArt)",
+  "type": "object",
+  "properties": {
+    "nanobanana": {
+      "type": "object",
+      "description": "Nanobanana text-to-image configuration",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "Enable/disable Nanobanana skill",
+          "default": true
+        },
+        "apiKey": {
+          "type": "string",
+          "description": "API key for Nano-banana service"
+        },
+        "baseUrl": {
+          "type": "string",
+          "description": "API base URL",
+          "default": "https://api.bltcy.ai"
+        },
+        "defaultModel": {
+          "type": "string",
+          "enum": ["nano-banana", "nano-banana-hd"],
+          "description": "Default model to use",
+          "default": "nano-banana"
+        },
+        "defaultAspectRatio": {
+          "type": "string",
+          "enum": ["1:1", "4:3", "3:4", "16:9", "9:16", "2:3", "3:2", "4:5", "5:4", "21:9"],
+          "description": "Default aspect ratio",
+          "default": "1:1"
+        }
+      },
+      "required": ["apiKey"]
+    },
+    "nanobananaEdit": {
+      "type": "object",
+      "description": "Nanobanana-Edit image-to-image generative editing configuration",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "Enable/disable Nanobanana-Edit skill",
+          "default": true
+        },
+        "apiKey": {
+          "type": "string",
+          "description": "API key for Nano-banana Edit service (can be same as nanobanana)"
+        },
+        "baseUrl": {
+          "type": "string",
+          "description": "API base URL",
+          "default": "https://api.bltcy.ai"
+        },
+        "defaultModel": {
+          "type": "string",
+          "enum": ["nano-banana", "nano-banana-hd"],
+          "description": "Default model to use",
+          "default": "nano-banana"
+        }
+      },
+      "required": ["apiKey"]
+    },
+    "jarvisart": {
+      "type": "object",
+      "description": "JarvisArt image editing configuration",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "Enable/disable JarvisArt skill",
+          "default": true
+        },
+        "apiEndpoint": {
+          "type": "string",
+          "description": "API server address",
+          "default": "localhost"
+        },
+        "apiPort": {
+          "type": "integer",
+          "description": "API server port",
+          "default": 8002
+        },
+        "modelName": {
+          "type": "string",
+          "description": "Model name for JarvisArt",
+          "default": "qwen2_vl"
+        },
+        "apiKey": {
+          "type": "string",
+          "description": "API key (if required)",
+          "default": "0"
+        },
+        "condaEnvName": {
+          "type": "string",
+          "description": "Conda environment name",
+          "default": "jarvisart_web"
+        }
+      }
+    },
+    "websearch": {
+      "type": "object",
+      "description": "WebSearch web searching configuration",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "Enable/disable WebSearch skill",
+          "default": true
+        },
+        "apiKey": {
+          "type": "string",
+          "description": "Tavily API key"
+        },
+        "provider": {
+          "type": "string",
+          "enum": ["tavily"],
+          "description": "Search provider",
+          "default": "tavily"
+        },
+        "defaultSearchType": {
+          "type": "string",
+          "enum": ["general", "news", "images"],
+          "description": "Default search type",
+          "default": "general"
+        },
+        "defaultMaxResults": {
+          "type": "integer",
+          "description": "Default max results",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 20
+        },
+        "searchDepth": {
+          "type": "string",
+          "enum": ["basic", "advanced"],
+          "description": "Search depth",
+          "default": "basic"
+        },
+        "downloadImages": {
+          "type": "boolean",
+          "description": "Whether to download images",
+          "default": false
+        },
+        "timeout": {
+          "type": "integer",
+          "description": "Timeout in milliseconds",
+          "default": 30000
+        }
+      },
+      "required": ["apiKey"]
+    },
+    "sora2": {
+      "type": "object",
+      "description": "Sora2 video generation configuration (text-to-video and image-to-video)",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "Enable/disable Sora2 skill",
+          "default": true
+        },
+        "apiKey": {
+          "type": "string",
+          "description": "API key for Sora2 service"
+        },
+        "baseUrl": {
+          "type": "string",
+          "description": "API base URL",
+          "default": "https://api.bltcy.ai"
+        },
+        "defaultModel": {
+          "type": "string",
+          "enum": ["sora-2", "sora-2-pro"],
+          "description": "Default model (sora-2 for standard, sora-2-pro for HD and longer videos)",
+          "default": "sora-2"
+        },
+        "defaultAspectRatio": {
+          "type": "string",
+          "enum": ["16:9", "9:16"],
+          "description": "Default video aspect ratio",
+          "default": "16:9"
+        },
+        "defaultDuration": {
+          "type": "string",
+          "enum": ["10", "15", "25"],
+          "description": "Default video duration in seconds (25s only available with sora-2-pro)",
+          "default": "10"
+        },
+        "pollInterval": {
+          "type": "integer",
+          "description": "Task status polling interval in seconds",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 30
+        },
+        "timeout": {
+          "type": "integer",
+          "description": "Task timeout in seconds (video generation may take 1-10 minutes)",
+          "default": 600,
+          "minimum": 60,
+          "maximum": 1800
+        },
+        "downloadProxy": {
+          "type": "string",
+          "description": "HTTP/HTTPS proxy for downloading videos (e.g., http://127.0.0.1:7890). Leave empty to disable proxy.",
+          "default": ""
+        }
+      },
+      "required": ["apiKey"]
+    }
+  }
+}

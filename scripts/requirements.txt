@@ -1,0 +1,15 @@
+# JarvisX-Cowork 统一依赖文件
+# 所有 AI 工具共享的 Python 依赖
+# 安装命令: pip install --user -r requirements.txt
+
+# === 通用依赖 ===
+requests>=2.28.0          # HTTP 请求 (所有工具)
+Pillow>=9.0.0             # 图像处理 (JarvisArt, Nanobanana)
+
+# === JarvisArt 专用 ===
+openai>=1.0.0             # OpenAI/VLM API
+aiohttp>=3.8.0            # 异步 HTTP (Lightroom 通信)
+json_repair>=0.1.0        # JSON 修复
+
+# === WebSearch 专用 ===
+tavily-python>=0.3.0      # Tavily 搜索 API

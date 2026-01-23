@@ -1,0 +1,96 @@
+{
+  "$schema": "jarvisx-config-v1",
+  "version": "1.0",
+  "_comment": "JarvisX-Coworker 完整配置文件示例。复制此文件并填入您的实际配置值,然后在设置界面中导入。",
+  
+  "api": {
+    "_comment": "Claude API 配置 - 必须填写",
+    "baseURL": "https://api.anthropic.com",
+    "apiKey": "sk-your-anthropic-api-key-here",
+    "model": "claude-sonnet-4-5-20250929",
+    "apiType": "anthropic"
+  },
+  
+  "skills": {
+    "nanobanana": {
+      "_comment": "Nanobanana 文生图配置",
+      "enabled": true,
+      "apiKey": "sk-your-nanobanana-api-key-here",
+      "baseUrl": "https://api.bltcy.ai",
+      "defaultModel": "nano-banana",
+      "defaultAspectRatio": "1:1",
+      "asyncMode": true,
+      "pollInterval": 3,
+      "timeout": 300
+    },
+    
+    "nanobananaEdit": {
+      "_comment": "Nanobanana-Edit 图片编辑配置(通常与 nanobanana 使用相同的 API Key)",
+      "enabled": true,
+      "apiKey": "sk-your-nanobanana-api-key-here",
+      "baseUrl": "https://api.bltcy.ai",
+      "defaultModel": "nano-banana",
+      "asyncMode": true,
+      "pollInterval": 3,
+      "timeout": 300
+    },
+    
+    "jarvisart": {
+      "_comment": "JarvisArt 智能修图配置 - 需要本地部署 JarvisArt 服务",
+      "enabled": true,
+      "apiEndpoint": "localhost",
+      "apiPort": 8002,
+      "modelName": "qwen2_vl",
+      "apiKey": "0",
+      "condaEnvName": "jarvisart_demo"
+    },
+    
+    "websearch": {
+      "_comment": "WebSearch 网页搜索配置 - 需要 Tavily API Key (https://tavily.com/)",
+      "enabled": true,
+      "apiKey": "tvly-your-tavily-api-key-here",
+      "provider": "tavily",
+      "defaultSearchType": "general",
+      "defaultMaxResults": 5,
+      "searchDepth": "basic",
+      "downloadImages": false,
+      "timeout": 30000
+    },
+    
+    "sora2": {
+      "_comment": "Sora2 视频生成配置",
+      "enabled": true,
+      "apiKey": "sk-your-sora2-api-key-here",
+      "baseUrl": "https://api.bltcy.ai",
+      "defaultModel": "sora-2",
+      "defaultAspectRatio": "16:9",
+      "defaultDuration": "10",
+      "pollInterval": 5,
+      "timeout": 600,
+      "downloadProxy": ""
+    },
+    
+    "lightroom": {
+      "_comment": "Adobe Lightroom 集成配置 - 需要安装 XMPlayer 插件",
+      "enabled": true,
+      "pluginHost": "127.0.0.1",
+      "pluginPort": 7878,
+      "apiHost": "localhost",
+      "apiPort": 7777,
+      "reconnect": {
+        "baseRetryDelay": 2.0,
+        "maxRetryDelay": 60.0,
+        "retryMultiplier": 1.5,
+        "healthCheckInterval": 30.0
+      },
+      "processing": {
+        "maxWaitTime": 30,
+        "defaultOutputDir": "/tmp/lightroom_processed"
+      },
+      "logging": {
+        "level": "INFO",
+        "enableDebug": false
+      }
+    }
+  }
+}
