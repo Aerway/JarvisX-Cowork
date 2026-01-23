@@ -197,6 +197,26 @@ We also thank Anthropic for their excellent Claude Cowork product: [Cowork: Clau
 
 ---
 
+## 🌤️ Discussion Group
+
+If you have any questions during the trial, running or deployment, feel free to join our WeChat group discussion! 
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="assets/wechat_group0.jpg" alt="WeChat Group 1" width="300px">
+        <p>WeChat Group 1</p>
+      </td>
+      <td align="center">
+        <img src="assets/wechat_group.jpg" alt="WeChat Group 2" width="300px">
+        <p>WeChat Group 2</p>
+      </td>
+    </tr>
+  </table>
+  <p>Scan QR code to join WeChat group discussion</p>
+</div>
+
 ## 📄 License
 
 MIT License - See [LICENSE](LICENSE)
