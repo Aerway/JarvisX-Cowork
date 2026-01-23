@@ -20,6 +20,18 @@
 
 ---
 
+## 🎬 演示视频
+
+<div align="center">
+
+[![观看演示视频](assets/demo1.png)](https://youtu.be/SiNsTmGbWlo)
+
+*👆 点击上方图片观看演示视频*
+
+</div>
+
+---
+
 ## 💡 我们想做什么（以及为什么不一样）
 
 市面上的很多 “cowork / 办公智能体” 更偏向写邮件、做表格、跑流程。  

@@ -20,6 +20,18 @@ English | [中文](README_ZH.md)
 
 ---
 
+## 🎬 Demo Video
+
+<div align="center">
+
+[![Watch the Demo](assets/demo1.png)](https://youtu.be/SiNsTmGbWlo)
+
+*👆 Click the image above to watch the demo video*
+
+</div>
+
+---
+
 ## 💡 What We're Building (And Why It's Different)
 
 Many "cowork / office agents" focus on writing emails, filling spreadsheets, and running workflows.  
