@@ -1,8 +1,38 @@
 # Bun Install/Build Troubleshooting Guide
 
-If you encounter issues with `bun install` or `bun run dist:*` (such as hanging, timeout, or build failures), follow these steps:
+If you encounter issues with `bun install` or `bun run dist:*` (such as hanging, timeout, or build failures).
+## Complete One-Click Install Script
 
-## Step 1: Enable Mirror Configuration
+```bash
+#!/bin/bash
+# JarvisX-Cowork One-Click Install Script
+
+cd /path/to/JarvisX-Cowork
+
+# Clean environment
+rm -rf node_modules bun.lockb dist/
+
+# Clear potentially corrupted Electron cache
+rm -rf ~/Library/Caches/electron/electron-v*-darwin-arm64.zip 2>/dev/null
+
+# Generate package-lock.json
+npm install --package-lock-only
+
+# Set mirrors and install
+export ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/
+export ELECTRON_BUILDER_BINARIES_MIRROR=https://npmmirror.com/mirrors/electron-builder-binaries/
+
+bun install
+
+# Build (macOS ARM64 as example)
+bun run dist:mac-arm64
+
+echo "Build complete! App is located at dist/mac-arm64/JarvisX-Cowork.app"
+```
+
+---
+
+## Manual Configuration Step 1: Enable Mirror Configuration
 
 Edit the `.npmrc` file in the project root and uncomment the mirror settings:
 
@@ -100,36 +130,7 @@ bun run dist:linux
 
 ---
 
-## Complete One-Click Install Script
 
-```bash
-#!/bin/bash
-# JarvisX-Cowork One-Click Install Script
-
-cd /path/to/JarvisX-Cowork
-
-# Clean environment
-rm -rf node_modules bun.lockb dist/
-
-# Clear potentially corrupted Electron cache
-rm -rf ~/Library/Caches/electron/electron-v*-darwin-arm64.zip 2>/dev/null
-
-# Generate package-lock.json
-npm install --package-lock-only
-
-# Set mirrors and install
-export ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/
-export ELECTRON_BUILDER_BINARIES_MIRROR=https://npmmirror.com/mirrors/electron-builder-binaries/
-
-bun install
-
-# Build (macOS ARM64 as example)
-bun run dist:mac-arm64
-
-echo "Build complete! App is located at dist/mac-arm64/JarvisX-Cowork.app"
-```
-
----
 
 ## Quick Reference Table
 
