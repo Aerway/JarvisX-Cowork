@@ -101,6 +101,12 @@ bun run dist:mac-arm64    # macOS Apple Silicon
 open "dist/mac-arm64/JarvisX-Cowork.app"
 ```
 
+#### Bun 安装/构建问题解决方案
+
+如果你在使用 `bun install` 或 `bun run dist:*` 时遇到问题（如卡住、超时、构建失败），请参阅详细的故障排除指南：
+
+👉 **[Bun 安装/构建问题解决方案](docs/debug/BUILD_TROUBLESHOOTING_ZH.md)**
+
 
 ---
 
@@ -176,7 +182,7 @@ bun run lint
 JarvisX-Cowork 基于开源项目 **Claude-Cowork** 二次开发，在此向原作者与社区致谢。  
 项目来源与灵感来自：[DevAgentForge/Claude-Cowork](https://github.com/DevAgentForge/Claude-Cowork?tab=readme-ov-file)。
 
-同时，我们在项目叙事、用例展示与文档呈现上参考了 Anthropic 对 Claude Cowork 的官方介绍（research preview）：[Cowork: Claude Code for the rest of your work](https://claude.com/blog/cowork-research-preview)，在此一并致谢。
+同时，感谢 Anthropic 对 Claude Cowork 的出色产品：[Cowork: Claude Code for the rest of your work](https://claude.com/blog/cowork-research-preview)，在此一并致谢。
 
 ---
 

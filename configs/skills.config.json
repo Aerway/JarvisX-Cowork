@@ -1,0 +1,70 @@
+{
+  "nanobanana": {
+    "enabled": true,
+    "apiKey": "sk-your-api-key-here",
+    "baseUrl": "https://api.bltcy.ai",
+    "defaultModel": "nano-banana",
+    "defaultAspectRatio": "1:1",
+    "asyncMode": true,
+    "pollInterval": 3,
+    "timeout": 300
+  },
+  "nanobananaEdit": {
+    "enabled": true,
+    "apiKey": "sk-your-api-key-here",
+    "baseUrl": "https://api.bltcy.ai",
+    "defaultModel": "nano-banana",
+    "asyncMode": true,
+    "pollInterval": 3,
+    "timeout": 300
+  },
+  "jarvisart": {
+    "enabled": true,
+    "apiEndpoint": "localhost",
+    "apiPort": 8002,
+    "modelName": "qwen2_vl",
+    "apiKey": "0"
+  },
+  "websearch": {
+    "enabled": true,
+    "apiKey": "tvly-your-tavily-api-key-here",
+    "provider": "tavily",
+    "defaultSearchType": "general",
+    "defaultMaxResults": 5,
+    "searchDepth": "basic",
+    "downloadImages": false,
+    "timeout": 30000
+  },
+  "sora2": {
+    "enabled": true,
+    "apiKey": "sk-your-api-key-here",
+    "baseUrl": "https://api.bltcy.ai",
+    "defaultModel": "sora-2",
+    "defaultAspectRatio": "16:9",
+    "defaultDuration": "10",
+    "pollInterval": 5,
+    "timeout": 600,
+    "downloadProxy": ""
+  },
+  "lightroom": {
+    "enabled": true,
+    "pluginHost": "127.0.0.1",
+    "pluginPort": 7878,
+    "apiHost": "localhost",
+    "apiPort": 7777,
+    "reconnect": {
+      "baseRetryDelay": 2.0,
+      "maxRetryDelay": 60.0,
+      "retryMultiplier": 1.5,
+      "healthCheckInterval": 30.0
+    },
+    "processing": {
+      "maxWaitTime": 30,
+      "defaultOutputDir": "/tmp/lightroom_processed"
+    },
+    "logging": {
+      "level": "INFO",
+      "enableDebug": false
+    }
+  }
+}

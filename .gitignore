@@ -19,6 +19,7 @@ loglevel.log
 .vscode/*
 !.vscode/extensions.json
 .idea
+.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
@@ -71,24 +72,9 @@ env/
 /tmp/
 *.pyc
 
-# ==================== 敏感配置文件 (IMPORTANT!) ====================
-# 包含 API Keys 的配置文件 - 绝不能提交!
-configs/skills.config.json
-configs/jarvisx-config.json
-configs/*.local.json
+# Skills configuration (contains sensitive API keys)
+# configs/skills.config.json
+# configs/*.local.json
 
-# ==================== 用户生成的输出文件 ====================
-# 这些目录包含用户生成的测试文件
-scripts/Sora2/output/
+# Nanobanana generated images (for testing)
 scripts/Nanobanana/output/
-scripts/Nanobanana-Edit/output/
-scripts/JarvisArt/clients/output/
-
-# ==================== TypeScript 构建信息 ====================
-tsconfig.tsbuildinfo
-
-# ==================== LLaMA-Factory 临时文件 ====================
-scripts/JarvisArt/servers/llamafactory/*.egg-info/
-scripts/JarvisArt/servers/llamafactory/build/
-scripts/JarvisArt/servers/llamafactory/dist/
-scripts/JarvisArt/servers/llamafactory/.cache/

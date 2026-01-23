@@ -8,7 +8,9 @@
     "baseURL": "https://api.anthropic.com",
     "apiKey": "sk-your-anthropic-api-key-here",
     "model": "claude-sonnet-4-5-20250929",
-    "apiType": "anthropic"
+    "apiType": "anthropic",
+    "httpProxy": "",
+    "apiTimeout": 600000
   },
   
   "skills": {

@@ -18,6 +18,6 @@ export function getIconPath() {
     return path.join(
         app.getAppPath(),
         isDev() ? './' : '../',
-        '/assets/logo/jarvisx-color.png'
+        '/templateIcon.png'
     )
 }

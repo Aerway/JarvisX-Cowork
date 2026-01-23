@@ -6,7 +6,7 @@
 
 **Open Claude Cowork: A Personal AI Creative Assistant for Everyone**
 
-Turn a terminal-only AI into a **visual, collaborative, and creative** desktop teammate.
+Turn a terminal-only AI into a **visual, collaborative, and creative** desktop companion.
 
 [![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/DevAgentForge/JarvisX-Cowork/releases)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -20,55 +20,55 @@ English | [中文](README_ZH.md)
 
 ---
 
-## 💡 What we’re building (and why it’s different)
+## 💡 What We're Building (And Why It's Different)
 
-Many “cowork / office agents” stop at emails, docs, and workflow automation.  
-**JarvisX-Cowork aims further: a personal AI creative assistant for everyone.** When you’re out of inspiration, it can search the web. When you need output, it can go from text → visuals → refined assets.
+Many "cowork / office agents" focus on writing emails, filling spreadsheets, and running workflows.  
+**JarvisX-Cowork goes further: building a "Personal AI Creative Assistant" for everyone** — when you're out of ideas, it can search the web for references; when you need output, it can take you from copy to visuals all the way through.
 
-Think of it as a single creative pipeline:
+Think of it as a creative workflow:
 
-**No idea → WebSearch for references → generate images → refine (Lightroom-friendly) → generate videos → build stunning demos / decks / docs**
+**Blank canvas → WebSearch for references → generate images → refine (Lightroom integration) → create videos → build stunning demos / decks / docs**
 
-It still keeps what you love from Open Claude Cowork:
-- **Anthropic-compatible config**: reuse `~/.claude/settings.json`
-- **Desktop visibility**: streaming output, session history, visual tool results
-- **Human-in-the-loop control**: approvals for sensitive tool operations
-
----
-
-## ✨ What you can do with it
-
-- **Creative & content**: write briefs, scripts, docs, and deck outlines; produce assets for demos and product showcases
-- **Visual creation**: text-to-image, image editing, and a refine-first workflow (with pro editing integration)
-- **Video generation**: create short videos from text or images for marketing and storytelling
-- **Real-time knowledge**: search the web for references and cite sources
-- **Dev collaboration**: code, run commands, manage files — with a UI that makes it reviewable
+At the same time, it keeps the core strengths of "Open Claude Cowork":  
+- **Anthropic API compatible**: reuses `~/.claude/settings.json` (no reinventing the wheel)  
+- **Desktop visualization**: streaming output, message cards, session management  
+- **Controllable & auditable**: key tool operations require your confirmation (permission panel)
 
 ---
 
-## ✅ Creative tools
+## ✨ What You Can Do With It
 
-| Feature | What it does | 📖 Docs |
+- **Creative & content**: write copy, proposals, scripts, generate posters/illustrations, create presentation/PPT structures, produce project documentation  
+- **Visual creation**: text-to-image, image-to-image editing, a refinement workflow from "decent" to "polished" (with professional editing tool integration)  
+- **Video capabilities**: generate short videos from text/images for product showcases, event teasers, social media content  
+- **Real-time information**: search web/news/images and provide citable summaries with sources  
+- **Dev collaboration**: write code, edit code, run commands, organize files (the workflow you know)
+
+> The goal isn't just an assistant that "does your office work", but one that "helps you bring ideas to life". From inspiration to output, the fewer tools you switch between, the better.
+
+---
+
+## ✅ Creative Tools Checklist
+
+| Feature | Main Capabilities | 📖 Docs |
 |:---|:---|:---|
-| **JarvisArt** | AI retouching, color grading, Lightroom workflow | [🚀 Model deployment](scripts/JarvisArt/servers/README.md) · [💻 Client usage](scripts/JarvisArt/clients/README.md) |
+| **JarvisArt** | Smart retouching, AI color grading, Lightroom integration | [🚀 Model Deployment](scripts/JarvisArt/servers/README.md) · [💻 Client Usage](scripts/JarvisArt/clients/README.md) |
 | **WebSearch** | Web/news/image search (Tavily API) | [📖 Guide](scripts/WebSearch/README.md) |
 | **Nanobanana** | Text-to-Image generation | [📖 Guide](scripts/Nanobanana/README.md) |
-| **Nanobanana-Edit** | Image-to-Image editing, mask support | [📖 Guide](scripts/Nanobanana-Edit/README.md) |
+| **Nanobanana-Edit** | Image-to-image editing, mask editing | [📖 Guide](scripts/Nanobanana-Edit/README.md) |
 | **Sora2** | Text-to-Video / Image-to-Video | [📖 Guide](scripts/Sora2/README.md) |
 
-> The table above focuses on **creative capabilities**. This project also includes common baseline capabilities from the Claude Code / Claude Agent ecosystem (files, commands, web, tasks, etc.).
+> The table above focuses on "creative capabilities". Beyond this, the project also inherits common baseline capabilities from the Claude Code/Claude Agent ecosystem (files/commands/web/tasks, etc.).
 
-### Claude Code (baseline capabilities) overview
+### Claude Code (Baseline Capabilities) Overview
 
-| Category | What it enables (examples) |
+| Category | What It Does (Examples) |
 |---|---|
-| **File operations** | Read/write/edit files, search and locate issues (e.g., Read/Write/Edit/Glob/Grep) |
-| **Command execution** | Run builds, scripts, automation flows (e.g., Bash) |
-| **Web access** | Fetch web pages for references and context (e.g., WebFetch) |
-| **Task planning** | Break down goals into steps and make progress (e.g., Task/Todo) |
-| **Safety approvals** | Human-in-the-loop confirmations for sensitive actions |
-
----
+| **File operations** | Read/write/edit files, batch search and locate issues (e.g., Read/Write/Edit/Glob/Grep) |
+| **Command execution** | Run builds, install dependencies, script execution, automation pipelines (e.g., Bash) |
+| **Web capabilities** | Fetch web content for reference retrieval and context (e.g., WebFetch) |
+| **Task planning** | Break down complex goals into steps, continuously push forward and report progress (e.g., Task/Todo) |
+| **Safety confirmation** | Confirm and authorize potentially destructive operations (Human-in-the-loop) |
 
 ## 🚀 Quick Start
 
@@ -81,8 +81,7 @@ It still keeps what you love from Open Claude Cowork:
 #### Prerequisites
 
 - [Bun](https://bun.sh/) or Node.js 22+
-- Optional: if you already have `~/.claude/settings.json`, you can reuse your existing API config
-- Python 3.11+ (required for creative skills)
+- Python 3.11+ (required when using creative skills)
 
 ```bash
 # Clone the repository
@@ -95,102 +94,69 @@ bun install
 # Development mode
 bun run dev
 
-# Build production binaries
+# Build production version
 bun run dist:mac-arm64    # macOS Apple Silicon
 
-# Start application
+# Start the app
 open "dist/mac-arm64/JarvisX-Cowork.app"
 ```
 
-#### China Users: Mirror Configuration
+#### Troubleshooting Bun Install/Build Issues
 
-```bash
-# Configure mirrors
-echo "electron_mirror=https://npmmirror.com/mirrors/electron/" > .npmrc
-echo "registry=https://registry.npmmirror.com" >> .npmrc
+If you encounter issues with `bun install` or `bun run dist:*` (such as hanging, timeout, or build failures), please refer to the detailed troubleshooting guide:
 
-# Reinstall
-bun install
-```
+👉 **[Bun Install/Build Troubleshooting Guide](docs/debug/BUILD_TROUBLESHOOTING.md)**
 
 ---
 
 ## ⚙️ Configuration
 
-### API Configuration
+### In-App Configuration
 
-JarvisX-Cowork can reuse the following configuration file:
-
-```bash
-~/.claude/settings.json
-```
-
-You can also configure everything in the **Settings** panel inside the app:
-- **One-click import**: import `configs/jarvisx-config.example.json` (then replace with your own keys/URLs)
-- **Manual input**: fill API Key / Base URL / Model, etc. directly in the UI
-
-### In-app setup (recommended)
-
-- **Option 1: Import JSON**: App → Settings → Import config, choose `configs/jarvisx-config.example.json`, then replace placeholder keys/URLs with your own.
-- **Option 2: Manual input**: fill API Key / Base URL / Model in the same Settings page, and enable skills as needed.
+- **Option 1: One-click JSON Import**: Open App → Settings → Import Config, select `configs/jarvisx-config.example.json`, then replace the placeholder Keys/URLs with your own.
+- **Option 2: Manual Input**: Fill in API Key / Base URL / Model directly on the same settings page, and enable skills and fill in corresponding keys as needed.
 
 ![API config import guidance](assets/api-config-guidance.png)
 
-### Skills Configuration
-
-```bash
-# Copy example config
-cp configs/skills.config.example.json configs/skills.config.json
-
-# Edit with your API keys
-```
 
 <details>
-<summary>📋 Configuration Fields</summary>
+<summary>📋 Example Configuration Structure (Excerpt)</summary>
 
 ```json
 {
-  "nanobanana": {
-    "enabled": true,
-    "apiKey": "your-api-key",
-    "baseUrl": "https://api.bltcy.ai",
-    "defaultModel": "nano-banana"
+  "$schema": "jarvisx-config-v1",
+  "version": "1.0",
+  "api": {
+    "baseURL": "https://api.anthropic.com",
+    "apiKey": "sk-your-anthropic-api-key-here",
+    "model": "claude-sonnet-4-5-20250929",
+    "apiType": "anthropic"
   },
-  "websearch": {
-    "enabled": true,
-    "apiKey": "tvly-your-api-key",
-    "provider": "tavily"
-  },
-  "jarvisart": {
-    "enabled": true,
-    "apiEndpoint": "localhost",
-    "apiPort": 8002
-  },
-  "sora2": {
-    "enabled": true,
-    "apiKey": "your-api-key"
+  "skills": {
+    "websearch": { "enabled": true, "apiKey": "tvly-your-tavily-api-key-here" },
+    "nanobanana": { "enabled": true, "apiKey": "sk-your-nanobanana-api-key-here" }
   }
 }
 ```
 
 </details>
 
+### Test API Mirrors (Optional)
+
+To make the experimental environment easier to reproduce, you can use third-party API mirror sites during testing (**unofficial, not required**).  
+We make **no advertisement or endorsement**; please evaluate stability, compliance, and data security risks on your own.
+
+- **OpenAI/Anthropic compatible API (test)**: [`https://www.sssaicode.com/`](https://www.sssaicode.com/)
+- **Generative model API (Nanobanana / Sora, etc., test)**: [`https://api.bltcy.ai/`](https://api.bltcy.ai/)
+
+> Tip: For production use, prefer official or self-hosted services you trust, keep your keys secure, and avoid committing keys to the repository.
+
 ---
 
-### Test API mirrors (optional)
-
-To make the project easier to reproduce in a test environment, you may use third‑party API mirrors (**not official, not required**).  
-We provide these links for convenience only — **no endorsement**. Please evaluate reliability, compliance, and data security risks on your own.
-
-- **OpenAI/Anthropic-compatible API (test)**: [`https://www.sssaicode.com/`](https://www.sssaicode.com/)
-- **Generative model API (Nanobanana / Sora, test)**: [`https://api.bltcy.ai/`](https://api.bltcy.ai/)
-
-> Tip: For production, prefer official or self-hosted services and keep your keys private. Do not commit keys into the repo.
-
-## 🛠️ Development
+## 🛠️ Development Guide
 
 ```bash
-# Start dev server (hot reload)
+# Start development server (hot reload)
 bun run dev
 
 # TypeScript compilation
@@ -200,28 +166,22 @@ bun run build
 bun run lint
 ```
 
-More implementation details: `docs/summary/PROJECT_ANALYSIS.md`
+More details (architecture/modules/skill extensions): `docs/summary/PROJECT_ANALYSIS.md`
 
 ---
 
 ## 🤝 Contributing
 
-PRs are welcome!
-
-1. Fork the repository
-2. Create your feature branch `git checkout -b feature/xxx`
-3. Commit your changes `git commit -m 'Add xxx'`
-4. Push to the branch `git push origin feature/xxx`
-5. Open a Pull Request
+The project is continuously being improved. PRs from interested contributors are welcome!
 
 ---
 
 ## 🙏 Acknowledgements
 
-JarvisX-Cowork is a secondary development based on **Claude-Cowork**.  
-Credit and thanks to the original project: [DevAgentForge/Claude-Cowork](https://github.com/DevAgentForge/Claude-Cowork?tab=readme-ov-file).
+JarvisX-Cowork is a secondary development based on the open-source project **Claude-Cowork**. Thanks to the original authors and community.  
+Project origin and inspiration: [DevAgentForge/Claude-Cowork](https://github.com/DevAgentForge/Claude-Cowork?tab=readme-ov-file).
 
-We also took inspiration from Anthropic’s official Claude Cowork research preview post — [Cowork: Claude Code for the rest of your work](https://claude.com/blog/cowork-research-preview) — for product narrative, use-case presentation, and documentation structure.
+We also thank Anthropic for their excellent Claude Cowork product: [Cowork: Claude Code for the rest of your work](https://claude.com/blog/cowork-research-preview).
 
 ---
 
