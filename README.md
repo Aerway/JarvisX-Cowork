@@ -86,7 +86,7 @@ At the same time, it keeps the core strengths of "Open Claude Cowork":
 
 ### Option 1: Download Release
 
-👉 [Go to Releases](https://github.com/DevAgentForge/JarvisX-Cowork/releases)
+👉 [Go to Releases](https://github.com/LYL1015/JarvisX-Cowork/releases/tag/v0.1.0)
 
 ### Option 2: Build from Source
 

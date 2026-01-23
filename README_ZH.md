@@ -86,7 +86,7 @@
 
 ### 方式一：下载安装包
 
-👉 [前往 Releases 下载](https://github.com/DevAgentForge/JarvisX-Cowork/releases)
+👉 [前往 Releases 下载](https://github.com/LYL1015/JarvisX-Cowork/releases/tag/v0.1.0)
 
 ### 方式二：从源码构建
 
