@@ -108,6 +108,8 @@ bun run dev
 
 # Build production version
 bun run dist:mac-arm64    # macOS Apple Silicon
+bun run dist:mac-x64      # macOS Intel
+
 
 # Start the app
 open "dist/mac-arm64/JarvisX-Cowork.app"
