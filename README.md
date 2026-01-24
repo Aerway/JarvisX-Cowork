@@ -30,6 +30,21 @@ English | [中文](README_ZH.md)
 
 </div>
 
+
+<details open><summary>💡 Our JarvisX series work that may interest you ✨. </summary><p>
+<!--  may -->
+
+> [**JarvisEvo: Towards a Self-Evolving Photo Editing Agent with Synergistic Editor-Evaluator Optimization**](https://arxiv.org/pdf/2511.23002) <br>
+> Yunlong Lin, Lingqing Wang, Zixu Lin and Kunjie Lin, etc. <br>
+[![github](https://img.shields.io/badge/-Github-black?logo=github)](https://github.com/LYL1015/JarvisEvo)  [![github](https://img.shields.io/github/stars/LYL1015/JarvisEvo.svg?style=social)](https://github.com/LYL1015/JarvisEvo) [![arXiv](https://img.shields.io/badge/Arxiv-2511.23002-b31b1b.svg?logo=arXiv)](https://arxiv.org/pdf/2511.23002) [![Project Page](https://img.shields.io/badge/Project%20Page-Visit-blue)](https://jarvisevo.vercel.app/) <br>
+> </p></details>
+
+
+> [**[NeurIPS' 2025] JarvisArt: Liberating Human Artistic Creativity via an Intelligent Photo Retouching Agent**](https://arxiv.org/pdf/2506.17612) <br>
+> Yunlong Lin, Zixu Lin and Kunjie Lin, etc. <br>
+[![github](https://img.shields.io/badge/-Github-black?logo=github)](https://github.com/LYL1015/JarvisArt)  [![github](https://img.shields.io/github/stars/LYL1015/JarvisArt.svg?style=social)](https://github.com/LYL1015/JarvisArt) [![arXiv](https://img.shields.io/badge/Arxiv-2506.03147-b31b1b.svg?logo=arXiv)](https://arxiv.org/pdf/2506.17612) [![Project Page](https://img.shields.io/badge/Project%20Page-Visit-blue)](https://jarvisart.vercel.app/) [![Hugging Face Space](https://img.shields.io/badge/🤗-Space-yellow)](https://huggingface.co/spaces/LYL1015/JarvisArt-Preview) <br>
+> </p></details>
+
 ---
 
 ## 💡 What We're Building (And Why It's Different)
@@ -113,6 +128,7 @@ bun run dist:mac-x64      # macOS Intel
 
 # Start the app
 open "dist/mac-arm64/JarvisX-Cowork.app"
+open "dist/mac/JarvisX-Cowork.app"
 ```
 
 #### Troubleshooting Bun Install/Build Issues

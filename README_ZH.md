@@ -111,7 +111,8 @@ bun run dist:mac-arm64    # macOS Apple Silicon
 bun run dist:mac-x64      # macOS Intel
 
 # 启动软件
-open "dist/mac-arm64/JarvisX-Cowork.app"
+open "dist/mac-arm64/JarvisX-Cowork.app" # macOS Apple Silicon
+open "dist/mac/JarvisX-Cowork.app" # macOS Intel
 ```
 
 #### Bun 安装/构建问题解决方案
