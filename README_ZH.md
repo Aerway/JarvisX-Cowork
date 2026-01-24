@@ -198,6 +198,28 @@ JarvisX-Cowork 基于开源项目 **Claude-Cowork** 二次开发，在此向原�
 
 ---
 
+## 🌤️ 讨论群
+
+如果你在试用、运行或部署过程中有任何问题,欢迎加入我们的微信群讨论!
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="assets/wechat_group0.jpg" alt="微信群 1" width="300px">
+        <p>微信群 1</p>
+      </td>
+      <td align="center">
+        <img src="assets/wechat_group.jpg" alt="微信群 2" width="300px">
+        <p>微信群 2</p>
+      </td>
+    </tr>
+  </table>
+  <p>扫描二维码加入微信群讨论</p>
+</div>
+
+---
+
 ## 📄 许可证
 
 MIT License - 详见 [LICENSE](LICENSE)
