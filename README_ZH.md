@@ -108,6 +108,7 @@ bun run dev
 
 # 构建生产版本
 bun run dist:mac-arm64    # macOS Apple Silicon
+bun run dist:mac-x64      # macOS Intel
 
 # 启动软件
 open "dist/mac-arm64/JarvisX-Cowork.app"
@@ -198,9 +199,9 @@ JarvisX-Cowork 基于开源项目 **Claude-Cowork** 二次开发，在此向原�
 
 ---
 
-## 🌤️ 讨论群
+## 🌤️ 交流群
 
-如果你在试用、运行或部署过程中有任何问题,欢迎加入我们的微信群讨论!
+如果你在试用、运行或部署过程中有任何问题，欢迎加入我们的微信群讨论！
 
 <div align="center">
   <table>
@@ -218,7 +219,6 @@ JarvisX-Cowork 基于开源项目 **Claude-Cowork** 二次开发，在此向原�
   <p>扫描二维码加入微信群讨论</p>
 </div>
 
----
 
 ## 📄 许可证
 
