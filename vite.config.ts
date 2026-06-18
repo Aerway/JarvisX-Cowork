@@ -5,7 +5,8 @@ import tsconfigPaths from 'vite-tsconfig-paths';
 
 export default defineConfig(({ mode }) => {
 	const env = loadEnv(mode, process.cwd(), '');
-	const port = parseInt(env.PORT); // MUST BE LOWERCASE
+	const parsedPort = Number.parseInt(env.PORT ?? '', 10);
+	const port = Number.isFinite(parsedPort) ? parsedPort : 5173;
 
 	return {
 		plugins: [react(), tailwindcss(), tsconfigPaths()],
